@@ -472,7 +472,7 @@ ul {
   object-position: center top;
   border-radius: 50%;
   image-orientation: none;
-  transform: rotate(-90deg);
+  /* transform: rotate(-90deg); */
 }
 
 .hero-curve-arrow {
