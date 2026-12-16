@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Aspiring AI &amp; System Design Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of an MCA student at Trident Academy of Creative Technology aiming to become a Software Engineer specializing in AI and System Design Architecture."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow-top" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-mid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <nav class="container nav-bar" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Portfolio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#journey" class="nav-link">Journey</a></li>
+        <li><a href="#focus" class="nav-link">Aim &amp; Focus</a></li>
+        <li><a href="#hobbies" class="nav-link">Hobbies</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary btn-nav">
+        Connect <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="pill-badge">MCA SCHOLAR &bull; ASPIRING SOFTWARE ENGINEER</span>
+          <h1 class="hero-title">
+            Building <span class="accent">AI</span> &amp;<br />
+            System Architectures.
+          </h1>
+          <p class="hero-subtitle">
+            Currently pursuing MCA at <strong>Trident Academy of Creative Technology</strong> after
+            graduating in BCA with an <strong>8.75 CGPA</strong>. Focused on becoming a software
+            engineer with deep proficiency in the AI domain and System Designing Architecture.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#journey" class="btn btn-primary">
+              My Academic Journey <span class="arrow" aria-hidden="true">&#8599;</span>
+            </a>
+            <a href="#focus" class="btn btn-outline">
+              Explore Career Aim <span class="icon-inline" aria-hidden="true">&#9881;</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <p class="eyebrow-muted">KEY MILESTONES &amp; FOCUS</p>
+            <div class="badge-strip">
+              <div class="tech-pill" title="Master of Computer Applications">
+                <span class="tech-dot dot-purple"></span>
+                <span>MCA (Current)</span>
+              </div>
+              <div class="tech-pill" title="Salipur Autonomous College">
+                <span class="tech-dot dot-blue"></span>
+                <span>BCA &bull; 8.75 CGPA</span>
+              </div>
+              <div class="tech-pill" title="Artificial Intelligence">
+                <span class="tech-dot dot-cyan"></span>
+                <span>AI Domain</span>
+              </div>
+              <div class="tech-pill" title="System Designing Architecture">
+                <span class="tech-dot dot-emerald"></span>
+                <span>System Design</span>
+              </div>
+              <div class="tech-pill" title="Science PCMB">
+                <span class="tech-dot dot-amber"></span>
+                <span>PCMB Science</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="dot-grid" aria-hidden="true"></div>
+            <div class="portrait-orbit" aria-hidden="true"></div>
+            <div class="portrait-backdrop" aria-hidden="true"></div>
+
+            <div class="portrait-frame">
+              <img
+                src="img/me.jpeg"
+                alt="Personal portrait"
+                class="portrait-img"
+              />
+            </div>
+
+            <!-- Curved decorative arrow inspired by reference -->
+            <svg
+              class="hero-curve-arrow"
+              viewBox="0 0 80 80"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M15 62C36 68 54 54 44 38C36 26 24 38 35 46C46 54 62 34 58 14M58 14L49 21M58 14L66 23"
+                stroke="rgba(167, 139, 250, 0.55)"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Profile Card positioned cleanly to the right of the portrait -->
+          <div class="code-card" aria-label="Developer profile snippet">
+            <div class="code-card-header">
+              <span class="code-title">&lt;/&gt; Profile</span>
+              <span class="status-dot" aria-hidden="true"></span>
+            </div>
+            <pre class="code-body"><code id="profile-code"><span class="tok-kw">const</span> <span class="tok-var">engineer</span> <span class="tok-op">=</span> <span class="tok-brace">{</span>
+  <span class="tok-key">degree</span>: <span class="tok-str">"MCA (Pursuing)"</span>,
+  <span class="tok-key">bcaCgpa</span>: <span class="tok-num">8.75</span>,
+  <span class="tok-key">aim</span>: <span class="tok-brace">[</span>
+    <span class="tok-str">"AI Domain"</span>,
+    <span class="tok-str">"System Design"</span>
+  <span class="tok-brace">]</span>,
+  <span class="tok-key">hobbies</span>: <span class="tok-brace">[</span><span class="tok-str">"Music"</span>, <span class="tok-str">"Indoor Games"</span><span class="tok-brace">]</span>
+<span class="tok-brace">}</span>;</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Academic Metrics Section -->
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="pill-badge">ABOUT ME</span>
+          <h2 class="section-title-left">
+            Engineering intelligent<br />
+            &amp; scalable software
+          </h2>
+          <p class="section-desc">
+            Every step of my academic journey—from school at Bhagabati BidyaPitha, Sukleswer and
+            Science (PCMB) at Jabaharlal Nehru Degree College, to earning an 8.75 CGPA in BCA at
+            Salipur Autonomous College—has shaped my analytical mindset. Today at Trident Academy
+            of Creative Technology, I am channeling that growth toward AI and System Designing
+            Architecture.
+          </p>
+          <a href="#journey" class="btn btn-outline">
+            Explore Full Timeline <span aria-hidden="true">&#8595;</span>
+          </a>
+        </div>
+
+        <div class="metrics-grid reveal">
+          <div class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <div>
+              <div class="metric-value">8.75</div>
+              <div class="metric-label">BCA CGPA &bull; Salipur Autonomous</div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <div>
+              <div class="metric-value">MCA</div>
+              <div class="metric-label">Trident Academy of Creative Tech</div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+            </div>
+            <div>
+              <div class="metric-value">67%</div>
+              <div class="metric-label">10th Score (403 Marks)</div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 3" />
+              </svg>
+            </div>
+            <div>
+              <div class="metric-value">50%</div>
+              <div class="metric-label">12th Science PCMB (302 Marks)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus & Career Aim Section (Mirrors Reference Skills 3-col layout) -->
+    <section class="focus section" id="focus">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">MY AIM &amp; CORE FOCUS</span>
+          <h2 class="section-title">What I Am Mastering</h2>
+          <p class="section-subtitle">
+            Dedicated to bridging strong computer application fundamentals with modern Artificial
+            Intelligence and System Designing Architecture.
+          </p>
+        </div>
+
+        <div class="skills-columns reveal">
+          <!-- Column 1: AI Domain -->
+          <div class="skill-group">
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-purple">AI</span>
+                  Artificial Intelligence Domain
+                </span>
+                <span class="skill-tag">Primary Aim</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-indigo">ML</span>
+                  Machine Learning Foundations
+                </span>
+                <span class="skill-tag">Core Focus</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 82%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-cyan">LL</span>
+                  Intelligent Software Workflows
+                </span>
+                <span class="skill-tag">Exploring</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 78%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: System Design -->
+          <div class="skill-group">
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-violet">SD</span>
+                  System Designing Architecture
+                </span>
+                <span class="skill-tag">Primary Aim</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-blue">SC</span>
+                  Scalable Backend &amp; APIs
+                </span>
+                <span class="skill-tag">Core Focus</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 84%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-emerald">DB</span>
+                  Data Modeling &amp; Reliability
+                </span>
+                <span class="skill-tag">Building</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 80%"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 3: Academic Foundation -->
+          <div class="skill-group">
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-amber">CS</span>
+                  Computer Applications (BCA)
+                </span>
+                <span class="skill-tag">8.75 CGPA</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-pink">PG</span>
+                  Postgraduate Computing (MCA)
+                </span>
+                <span class="skill-tag">In Progress</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta">
+                <span class="skill-name">
+                  <span class="skill-badge badge-teal">PS</span>
+                  Analytical Science (PCMB)
+                </span>
+                <span class="skill-tag">Foundation</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress: 75%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Educational Journey Section (Mirrors Reference Card Grid) -->
+    <section class="journey section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">EDUCATION TIMELINE</span>
+          <h2 class="section-title">My Academic Journey</h2>
+          <p class="section-subtitle">
+            Every milestone from school classrooms to postgraduate engineering studies.
+          </p>
+        </div>
+
+        <div class="cards-grid journey-grid reveal">
+          <!-- 01: School -->
+          <article class="feature-card">
+            <div class="card-banner banner-1">
+              <span class="card-number">01</span>
+              <span class="card-pill">10th Standard</span>
+              <div class="banner-graphic">
+                <span class="big-stat">67%</span>
+                <span class="sub-stat">403 Marks</span>
+              </div>
+            </div>
+            <div class="card-content">
+              <h3>Bhagabati BidyaPitha, Sukleswer</h3>
+              <p>
+                Completed secondary schooling with <strong>67% (403 marks)</strong>, establishing core
+                discipline, mathematical curiosity, and academic persistence.
+              </p>
+              <div class="card-footer">
+                <span class="card-tag">School Journey</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: Higher Secondary -->
+          <article class="feature-card">
+            <div class="card-banner banner-2">
+              <span class="card-number">02</span>
+              <span class="card-pill">12th &bull; PCMB</span>
+              <div class="banner-graphic">
+                <span class="big-stat">50%</span>
+                <span class="sub-stat">302 Marks</span>
+              </div>
+            </div>
+            <div class="card-content">
+              <h3>Jabaharlal Nehru Degree College</h3>
+              <p>
+                Higher Secondary in <strong>Science (PCMB)</strong>—Physics, Chemistry, Mathematics,
+                and Biology—scoring <strong>50% (302 marks)</strong> and strengthening scientific reasoning.
+              </p>
+              <div class="card-footer">
+                <span class="card-tag">Higher Secondary</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: BCA -->
+          <article class="feature-card">
+            <div class="card-banner banner-3">
+              <span class="card-number">03</span>
+              <span class="card-pill">Graduation</span>
+              <div class="banner-graphic">
+                <span class="big-stat">8.75</span>
+                <span class="sub-stat">CGPA</span>
+              </div>
+            </div>
+            <div class="card-content">
+              <h3>Salipur Autonomous College</h3>
+              <p>
+                Completed <strong>Bachelor of Computer Applications (BCA)</strong> with an impressive
+                <strong>8.75 CGPA</strong>, discovering my passion for software engineering.
+              </p>
+              <div class="card-footer">
+                <span class="card-tag">BCA Journey</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: MCA -->
+          <article class="feature-card card-highlight">
+            <div class="card-banner banner-4">
+              <span class="card-number">04</span>
+              <span class="card-pill pill-active">Current</span>
+              <div class="banner-graphic">
+                <span class="big-stat">MCA</span>
+                <span class="sub-stat">In Progress</span>
+              </div>
+            </div>
+            <div class="card-content">
+              <h3>Trident Academy of Creative Technology</h3>
+              <p>
+                Currently pursuing <strong>MCA</strong> to master software engineering, Artificial
+                Intelligence systems, and scalable System Designing Architecture.
+              </p>
+              <div class="card-footer">
+                <span class="card-tag tag-active">Current Journey</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies & Beyond Code Section -->
+    <section class="hobbies section" id="hobbies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">BEYOND THE SCREEN</span>
+          <h2 class="section-title">Hobbies &amp; Personal Interests</h2>
+        </div>
+
+        <div class="hobbies-grid reveal">
+          <article class="hobby-card">
+            <div class="hobby-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 18V5l12-2v13" />
+                <circle cx="6" cy="18" r="3" />
+                <circle cx="18" cy="16" r="3" />
+              </svg>
+            </div>
+            <div class="hobby-body">
+              <span class="hobby-index">01</span>
+              <h3>Music</h3>
+              <p>
+                Music keeps my mind calm, fuels creativity, and gives me rhythm during long coding,
+                learning, and architecture design sessions.
+              </p>
+            </div>
+          </article>
+
+          <article class="hobby-card">
+            <div class="hobby-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor" />
+                <circle cx="15.5" cy="8.5" r="1.5" fill="currentColor" />
+                <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+                <circle cx="8.5" cy="15.5" r="1.5" fill="currentColor" />
+                <circle cx="15.5" cy="15.5" r="1.5" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="hobby-body">
+              <span class="hobby-index">02</span>
+              <h3>Indoor Games</h3>
+              <p>
+                Playing indoor games sharpens strategic foresight, patience, and tactical decision
+                making—skills that translate naturally to system design.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact Section -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid reveal">
+        <div class="footer-cta">
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2>Ready to build &amp; learn together?</h2>
+          <p>
+            I'm always open to connecting with fellow developers, mentors, and teams passionate
+            about AI engineering and system architecture.
+          </p>
+          <button type="button" class="btn btn-primary" id="open-contact-modal">
+            Get In Touch <span class="arrow" aria-hidden="true">&#8599;</span>
+          </button>
+        </div>
+
+        <div class="quote-card">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="quote-text">
+            My aim is to become a software engineer having proficient knowledge in the AI domain
+            and System Designing Architecture.
+          </p>
+          <div class="quote-author">
+            <img src="img/me.jpeg" alt="Profile avatar" class="quote-avatar" />
+            <div>
+              <strong>MCA Student</strong>
+              <span>Trident Academy of Creative Technology</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <span class="eyebrow">ACADEMIC PROFILE</span>
+          <ul class="summary-list">
+            <li><span>Current:</span> MCA &bull; Trident Academy</li>
+            <li><span>BCA:</span> 8.75 CGPA &bull; Salipur Autonomous</li>
+            <li><span>12th:</span> 50% (302) &bull; Science (PCMB)</li>
+            <li><span>10th:</span> 67% (403) &bull; Bhagabati BidyaPitha</li>
+            <li><span>Hobbies:</span> Music, Indoor Games</li>
+          </ul>
+          <a href="#top" class="back-top-link">Back to top &#8593;</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Personal Portfolio. All rights reserved.</p>
+        <p class="footer-built">Crafted for AI &amp; System Design Aspirations</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Contact Modal -->
+  <div class="modal-backdrop" id="contact-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title">Get In Touch</h3>
+        <button type="button" class="modal-close" id="close-contact-modal" aria-label="Close modal">
+          &times;
+        </button>
+      </div>
+      <p class="modal-desc">
+        Send a message or note below. Since this is a static portfolio, you can also replace the
+        placeholder email/social links in <code>index.html</code> with your own handles.
+      </p>
+      <form id="contact-form" class="contact-form">
+        <label>
+          <span>Your Name</span>
+          <input type="text" name="name" placeholder="Enter your name" required />
+        </label>
+        <label>
+          <span>Your Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Let's talk about AI, System Design, or software engineering..." required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
